@@ -109,7 +109,6 @@ function Pricing({ buy, user, busy }) {
     <div className="plans">
       {["Free", "Pro", "Business"].map((p, i) => (
         <article key={p}>
-          <small>0{i + 1} / PLAN</small>
           <h3>{p}</h3>
           <h2>
             ${[0, 9, 29][i]}
@@ -124,9 +123,23 @@ function Pricing({ buy, user, busy }) {
               ][i]
             }
           </p>
-          <p>Every {["24 hours", "hour", "15 minutes"][i]}</p>
-          <p>{i ? "AI recommendations" : "Structured audit reports"}</p>
-          {i === 2 && <p>Priority processing</p>}
+          <p>
+            {["Daily audits", "Hourly audits", "Audits every 15 minutes"][i]}
+          </p>
+          <dl className="entitlements">
+            <div>
+              <dt>Audit reports</dt>
+              <dd>Included</dd>
+            </div>
+            <div>
+              <dt>AI suggestions</dt>
+              <dd>{i > 0 ? "Included" : "Unavailable"}</dd>
+            </div>
+            <div>
+              <dt>Priority queue</dt>
+              <dd>{p === "Business" ? "Included" : "Standard queue"}</dd>
+            </div>
+          </dl>
           <button disabled={busy || user?.plan === p} onClick={() => buy(p)}>
             {user?.plan === p
               ? "Current plan"

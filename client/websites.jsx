@@ -154,6 +154,32 @@ function SiteList({ user, page }) {
           ))}
         </div>
       )}
+      {page === "overview" && scores.length > 0 && (
+        <section className="box">
+          <div className="boxTitle">
+            <h2>Website health</h2>
+            <Badge>Latest completed audits</Badge>
+          </div>
+          <ul className="healthChart">
+            {sites
+              .filter((s) => s.score != null)
+              .sort((a, b) => a.score - b.score)
+              .slice(0, 10)
+              .map((s) => (
+                <li key={s.id}>
+                  <a href={"#site/" + s.id}>{s.name}</a>
+                  <meter
+                    aria-label={s.name + " health score"}
+                    min="0"
+                    max="100"
+                    value={s.score}
+                  />
+                  <strong>{s.score}/100</strong>
+                </li>
+              ))}
+          </ul>
+        </section>
+      )}
       <section className="box">
         <div className="boxTitle">
           <h2>Monitored websites</h2>
@@ -223,7 +249,9 @@ function Report({ site, id }) {
                 <strong>{x.title}</strong>
                 <small>{x.url}</small>
               </span>
-              <Badge>{x.severity}</Badge>
+              <span className="badge severity" data-level={x.severity}>
+                {x.severity}
+              </span>
             </div>
           ))}
           {!r.issues.length && <p>No issues detected by these checks.</p>}

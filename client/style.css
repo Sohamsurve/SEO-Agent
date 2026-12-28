@@ -827,3 +827,54 @@ button:focus-visible {
     padding: 22px 18px;
   }
 }
+.entitlements {
+  width: 100%;
+  margin: 12px 0 18px;
+}
+.entitlements div {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  border-top: 1px solid var(--line);
+  padding: 8px 0;
+  font-size: 13px;
+}
+.entitlements dd {
+  margin: 0;
+  text-align: right;
+  color: var(--green);
+  font-weight: 600;
+}
+.healthChart {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.healthChart li {
+  display: grid;
+  grid-template-columns: minmax(70px, 1fr) 2fr auto;
+  gap: 12px;
+  align-items: center;
+  font-size: 13px;
+}
+.healthChart a {
+  overflow-wrap: anywhere;
+}
+.healthChart meter {
+  width: 100%;
+  height: 14px;
+  accent-color: var(--green);
+}
+.healthChart strong {
+  font-variant-numeric: tabular-nums;
+}
+.severity[data-level="high"] {
+  color: #8b3022;
+  background: #ffe7de;
+}
+.severity[data-level="medium"] {
+  color: #714c08;
+  background: #fbedcb;
+}
