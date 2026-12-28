@@ -1,0 +1,814 @@
+[
+  {
+    "site": "https://example.com/",
+    "report": {
+      "checkedAt": "2026-12-28T18:40:05.275Z",
+      "pages": [
+        {
+          "url": "https://example.com/",
+          "status": 200,
+          "responseMs": 86,
+          "bytes": 577,
+          "https": true,
+          "redirects": 0,
+          "title": "Example Domain",
+          "description": "",
+          "h1": 0,
+          "headings": [],
+          "headingSkips": 0,
+          "images": 0,
+          "missingAlt": 0,
+          "emptyAlt": 0,
+          "lang": "en",
+          "schema": false,
+          "internalLinks": [],
+          "scripts": 1
+        }
+      ],
+      "robots": false,
+      "sitemap": false,
+      "broken": [],
+      "categories": {
+        "Performance": 100,
+        "SEO": 64,
+        "Accessibility": 100,
+        "Content": 78
+      },
+      "overall": 86,
+      "issues": [
+        {
+          "category": "SEO",
+          "title": "Missing meta description",
+          "url": "https://example.com/",
+          "severity": "medium"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing structured data",
+          "url": "https://example.com/",
+          "severity": "low"
+        },
+        {
+          "category": "Content",
+          "title": "Provide one descriptive main heading",
+          "url": "https://example.com/",
+          "severity": "medium"
+        },
+        {
+          "category": "Content",
+          "title": "No internal navigation links found",
+          "url": "https://example.com/",
+          "severity": "low"
+        },
+        {
+          "category": "SEO",
+          "title": "Robots file unavailable",
+          "url": "https://example.com/",
+          "severity": "low"
+        },
+        {
+          "category": "SEO",
+          "title": "Sitemap unavailable",
+          "url": "https://example.com/",
+          "severity": "low"
+        }
+      ]
+    },
+    "ai": {
+      "provider": "MiniLM · local",
+      "items": [
+        {
+          "category": "SEO",
+          "title": "Missing meta description",
+          "url": "https://example.com/",
+          "severity": "medium",
+          "action": "Write a short meta description describing the page and the benefit of visiting it."
+        },
+        {
+          "category": "Content",
+          "title": "Provide one descriptive main heading",
+          "url": "https://example.com/",
+          "severity": "medium",
+          "action": "Use one descriptive H1 for the main topic. Nest subsections under H2 and H3."
+        },
+        {
+          "category": "SEO",
+          "title": "Missing structured data",
+          "url": "https://example.com/",
+          "severity": "low",
+          "action": "Add valid JSON-LD for the primary entity and validate the markup."
+        },
+        {
+          "category": "Content",
+          "title": "No internal navigation links found",
+          "url": "https://example.com/",
+          "severity": "low",
+          "action": "Add descriptive internal links to related pages using crawlable anchor elements."
+        },
+        {
+          "category": "SEO",
+          "title": "Robots file unavailable",
+          "url": "https://example.com/",
+          "severity": "low",
+          "action": "Publish a plain-text robots.txt at the origin and include the sitemap location."
+        },
+        {
+          "category": "SEO",
+          "title": "Sitemap unavailable",
+          "url": "https://example.com/",
+          "severity": "low",
+          "action": "Publish a valid XML sitemap containing canonical, indexable page URLs."
+        }
+      ]
+    }
+  },
+  {
+    "site": "https://www.iana.org/",
+    "report": {
+      "checkedAt": "2026-12-28T18:40:11.002Z",
+      "pages": [
+        {
+          "url": "https://www.iana.org/",
+          "status": 200,
+          "responseMs": 103,
+          "bytes": 4358,
+          "https": true,
+          "redirects": 0,
+          "title": "Internet Assigned Numbers Authority",
+          "description": "",
+          "h1": 1,
+          "headings": [
+            {
+              "level": 1,
+              "text": "Internet Assigned Numbers Authority"
+            },
+            {
+              "level": 2,
+              "text": "Domain Names"
+            },
+            {
+              "level": 2,
+              "text": "Number Resources"
+            },
+            {
+              "level": 2,
+              "text": "Protocol Assignments"
+            }
+          ],
+          "headingSkips": 0,
+          "images": 0,
+          "missingAlt": 0,
+          "emptyAlt": 0,
+          "lang": "",
+          "schema": false,
+          "internalLinks": [
+            "https://www.iana.org/about",
+            "https://www.iana.org/domains",
+            "https://www.iana.org/domains/root",
+            "https://www.iana.org/domains/root/db",
+            "https://www.iana.org/domains/int",
+            "https://www.iana.org/domains/arpa",
+            "https://www.iana.org/domains/idn-tables",
+            "https://www.iana.org/numbers",
+            "https://www.iana.org/help/abuse",
+            "https://www.iana.org/protocols",
+            "https://www.iana.org/protocols/apply",
+            "https://www.iana.org/time-zones",
+            "https://www.iana.org/numbers/registries",
+            "https://www.iana.org/numbers/allocations/",
+            "https://www.iana.org/news",
+            "https://www.iana.org/performance",
+            "https://www.iana.org/about/organization",
+            "https://www.iana.org/archive",
+            "https://www.iana.org/contact"
+          ],
+          "scripts": 3
+        },
+        {
+          "url": "https://www.iana.org/about",
+          "status": 200,
+          "responseMs": 234,
+          "bytes": 6825,
+          "https": true,
+          "redirects": 0,
+          "title": "About us",
+          "description": "",
+          "h1": 1,
+          "headings": [
+            {
+              "level": 1,
+              "text": "About IANA"
+            },
+            {
+              "level": 2,
+              "text": "Explore"
+            },
+            {
+              "level": 2,
+              "text": "News"
+            },
+            {
+              "level": 2,
+              "text": "Performance"
+            },
+            {
+              "level": 2,
+              "text": "The Organization"
+            },
+            {
+              "level": 2,
+              "text": "Archive"
+            },
+            {
+              "level": 2,
+              "text": "Contact us"
+            },
+            {
+              "level": 2,
+              "text": "About us"
+            }
+          ],
+          "headingSkips": 0,
+          "images": 6,
+          "missingAlt": 0,
+          "emptyAlt": 5,
+          "lang": "",
+          "schema": false,
+          "internalLinks": [
+            "https://www.iana.org/",
+            "https://www.iana.org/domains",
+            "https://www.iana.org/protocols",
+            "https://www.iana.org/numbers",
+            "https://www.iana.org/about",
+            "https://www.iana.org/news",
+            "https://www.iana.org/performance",
+            "https://www.iana.org/about/organization",
+            "https://www.iana.org/archive",
+            "https://www.iana.org/contact",
+            "https://www.iana.org/about/governance",
+            "https://www.iana.org/about/oversight",
+            "https://www.iana.org/about/planning",
+            "https://www.iana.org/about/excellence",
+            "https://www.iana.org/about/audits",
+            "https://www.iana.org/reports",
+            "https://www.iana.org/domains/root",
+            "https://www.iana.org/domains/int",
+            "https://www.iana.org/domains/arpa",
+            "https://www.iana.org/domains/idn-tables",
+            "https://www.iana.org/numbers/registries",
+            "https://www.iana.org/numbers/allocations/",
+            "https://www.iana.org/help/abuse",
+            "https://www.iana.org/time-zones"
+          ],
+          "scripts": 3
+        },
+        {
+          "url": "https://www.iana.org/domains",
+          "status": 200,
+          "responseMs": 1317,
+          "bytes": 7776,
+          "https": true,
+          "redirects": 0,
+          "title": "Domain Name Services",
+          "description": "",
+          "h1": 1,
+          "headings": [
+            {
+              "level": 1,
+              "text": "Domain Name Services"
+            },
+            {
+              "level": 2,
+              "text": "The DNS Root Zone"
+            },
+            {
+              "level": 2,
+              "text": ".INT"
+            },
+            {
+              "level": 2,
+              "text": ".ARPA"
+            },
+            {
+              "level": 2,
+              "text": "IDN Practices Repository"
+            },
+            {
+              "level": 2,
+              "text": "Label Generation Rulesets"
+            },
+            {
+              "level": 2,
+              "text": "Root Key Signing Key (DNSSEC)"
+            },
+            {
+              "level": 2,
+              "text": "Reserved Domains"
+            },
+            {
+              "level": 2,
+              "text": "Domain Names"
+            }
+          ],
+          "headingSkips": 0,
+          "images": 8,
+          "missingAlt": 0,
+          "emptyAlt": 7,
+          "lang": "",
+          "schema": false,
+          "internalLinks": [
+            "https://www.iana.org/",
+            "https://www.iana.org/domains",
+            "https://www.iana.org/protocols",
+            "https://www.iana.org/numbers",
+            "https://www.iana.org/about",
+            "https://www.iana.org/domains/root",
+            "https://www.iana.org/domains/int",
+            "https://www.iana.org/domains/arpa",
+            "https://www.iana.org/domains/idn-tables",
+            "https://www.iana.org/domains/lgrs",
+            "https://www.iana.org/dnssec",
+            "https://www.iana.org/domains/reserved",
+            "https://www.iana.org/domains/root/db",
+            "https://www.iana.org/domains/root/files",
+            "https://www.iana.org/domains/root/manage",
+            "https://www.iana.org/domains/root/help",
+            "https://www.iana.org/domains/int/manage",
+            "https://www.iana.org/domains/int/policy",
+            "https://www.iana.org/help/idn-repository-procedure",
+            "https://www.iana.org/domains/lgrs/root-zone",
+            "https://www.iana.org/domains/lgrs/reference",
+            "https://www.iana.org/dnssec/files",
+            "https://www.iana.org/dnssec/ceremonies",
+            "https://www.iana.org/dnssec/procedures",
+            "https://www.iana.org/dnssec/tcrs",
+            "https://www.iana.org/numbers/registries",
+            "https://www.iana.org/numbers/allocations/",
+            "https://www.iana.org/help/abuse",
+            "https://www.iana.org/time-zones",
+            "https://www.iana.org/news",
+            "https://www.iana.org/performance",
+            "https://www.iana.org/about/organization",
+            "https://www.iana.org/archive",
+            "https://www.iana.org/contact"
+          ],
+          "scripts": 3
+        },
+        {
+          "url": "https://www.iana.org/domains/root",
+          "status": 200,
+          "responseMs": 96,
+          "bytes": 7188,
+          "https": true,
+          "redirects": 0,
+          "title": "Root Zone Management",
+          "description": "",
+          "h1": 1,
+          "headings": [
+            {
+              "level": 1,
+              "text": "Root Zone Management"
+            },
+            {
+              "level": 2,
+              "text": "Top-level Domains"
+            },
+            {
+              "level": 2,
+              "text": "Files and Downloads"
+            },
+            {
+              "level": 2,
+              "text": "Delegation Management"
+            },
+            {
+              "level": 2,
+              "text": "Instructions and Guides"
+            },
+            {
+              "level": 2,
+              "text": "Root Zone DNSSEC Information"
+            },
+            {
+              "level": 2,
+              "text": "Domain Names"
+            }
+          ],
+          "headingSkips": 0,
+          "images": 6,
+          "missingAlt": 0,
+          "emptyAlt": 5,
+          "lang": "",
+          "schema": false,
+          "internalLinks": [
+            "https://www.iana.org/",
+            "https://www.iana.org/domains",
+            "https://www.iana.org/protocols",
+            "https://www.iana.org/numbers",
+            "https://www.iana.org/about",
+            "https://www.iana.org/domains/root/db",
+            "https://www.iana.org/domains/root/files",
+            "https://www.iana.org/domains/root/manage",
+            "https://www.iana.org/domains/root/help",
+            "https://www.iana.org/dnssec",
+            "https://www.iana.org/domains/root",
+            "https://www.iana.org/domains/int",
+            "https://www.iana.org/domains/int/manage",
+            "https://www.iana.org/domains/int/policy",
+            "https://www.iana.org/domains/arpa",
+            "https://www.iana.org/domains/idn-tables",
+            "https://www.iana.org/help/idn-repository-procedure",
+            "https://www.iana.org/domains/lgrs",
+            "https://www.iana.org/domains/lgrs/root-zone",
+            "https://www.iana.org/domains/lgrs/reference",
+            "https://www.iana.org/dnssec/files",
+            "https://www.iana.org/dnssec/ceremonies",
+            "https://www.iana.org/dnssec/procedures",
+            "https://www.iana.org/dnssec/tcrs",
+            "https://www.iana.org/domains/reserved",
+            "https://www.iana.org/numbers/registries",
+            "https://www.iana.org/numbers/allocations/",
+            "https://www.iana.org/help/abuse",
+            "https://www.iana.org/time-zones",
+            "https://www.iana.org/news",
+            "https://www.iana.org/performance",
+            "https://www.iana.org/about/organization",
+            "https://www.iana.org/archive",
+            "https://www.iana.org/contact"
+          ],
+          "scripts": 3
+        },
+        {
+          "url": "https://www.iana.org/domains/root/db",
+          "status": 200,
+          "responseMs": 1097,
+          "bytes": 949158,
+          "https": true,
+          "redirects": 0,
+          "title": "Top-Level Domains",
+          "description": "",
+          "h1": 1,
+          "headings": [
+            {
+              "level": 1,
+              "text": "Top-Level Domains"
+            }
+          ],
+          "headingSkips": 0,
+          "images": 4816,
+          "missingAlt": 0,
+          "emptyAlt": 4815,
+          "lang": "",
+          "schema": false,
+          "internalLinks": [
+            "https://www.iana.org/",
+            "https://www.iana.org/domains",
+            "https://www.iana.org/protocols",
+            "https://www.iana.org/numbers",
+            "https://www.iana.org/about",
+            "https://www.iana.org/domains/root",
+            "https://www.iana.org/domains/root/help",
+            "https://www.iana.org/domains/root/files",
+            "https://www.iana.org/domains/root/db/aaa",
+            "https://www.iana.org/domains/root/db/aarp",
+            "https://www.iana.org/domains/root/db/abarth",
+            "https://www.iana.org/domains/root/db/abb",
+            "https://www.iana.org/domains/root/db/abbott",
+            "https://www.iana.org/domains/root/db/abbvie",
+            "https://www.iana.org/domains/root/db/abc",
+            "https://www.iana.org/domains/root/db/able",
+            "https://www.iana.org/domains/root/db/abogado",
+            "https://www.iana.org/domains/root/db/abudhabi",
+            "https://www.iana.org/domains/root/db/ac",
+            "https://www.iana.org/domains/root/db/academy",
+            "https://www.iana.org/domains/root/db/accenture",
+            "https://www.iana.org/domains/root/db/accountant",
+            "https://www.iana.org/domains/root/db/accountants",
+            "https://www.iana.org/domains/root/db/aco",
+            "https://www.iana.org/domains/root/db/active",
+            "https://www.iana.org/domains/root/db/actor",
+            "https://www.iana.org/domains/root/db/ad",
+            "https://www.iana.org/domains/root/db/adac",
+            "https://www.iana.org/domains/root/db/ads",
+            "https://www.iana.org/domains/root/db/adult",
+            "https://www.iana.org/domains/root/db/ae",
+            "https://www.iana.org/domains/root/db/aeg",
+            "https://www.iana.org/domains/root/db/aero",
+            "https://www.iana.org/domains/root/db/aetna",
+            "https://www.iana.org/domains/root/db/af",
+            "https://www.iana.org/domains/root/db/afamilycompany",
+            "https://www.iana.org/domains/root/db/afl",
+            "https://www.iana.org/domains/root/db/africa",
+            "https://www.iana.org/domains/root/db/ag",
+            "https://www.iana.org/domains/root/db/agakhan",
+            "https://www.iana.org/domains/root/db/agency",
+            "https://www.iana.org/domains/root/db/ai",
+            "https://www.iana.org/domains/root/db/aig",
+            "https://www.iana.org/domains/root/db/aigo",
+            "https://www.iana.org/domains/root/db/airbus",
+            "https://www.iana.org/domains/root/db/airforce",
+            "https://www.iana.org/domains/root/db/airtel",
+            "https://www.iana.org/domains/root/db/akdn",
+            "https://www.iana.org/domains/root/db/al",
+            "https://www.iana.org/domains/root/db/alfaromeo",
+            "https://www.iana.org/domains/root/db/alibaba",
+            "https://www.iana.org/domains/root/db/alipay",
+            "https://www.iana.org/domains/root/db/allfinanz",
+            "https://www.iana.org/domains/root/db/allstate",
+            "https://www.iana.org/domains/root/db/ally",
+            "https://www.iana.org/domains/root/db/alsace",
+            "https://www.iana.org/domains/root/db/alstom",
+            "https://www.iana.org/domains/root/db/alt",
+            "https://www.iana.org/domains/root/db/am",
+            "https://www.iana.org/domains/root/db/amazon",
+            "https://www.iana.org/domains/root/db/americanexpress",
+            "https://www.iana.org/domains/root/db/americanfamily",
+            "https://www.iana.org/domains/root/db/amex",
+            "https://www.iana.org/domains/root/db/amfam",
+            "https://www.iana.org/domains/root/db/amica",
+            "https://www.iana.org/domains/root/db/amsterdam",
+            "https://www.iana.org/domains/root/db/an",
+            "https://www.iana.org/domains/root/db/analytics",
+            "https://www.iana.org/domains/root/db/android",
+            "https://www.iana.org/domains/root/db/anquan",
+            "https://www.iana.org/domains/root/db/anz",
+            "https://www.iana.org/domains/root/db/ao",
+            "https://www.iana.org/domains/root/db/aol",
+            "https://www.iana.org/domains/root/db/apartments",
+            "https://www.iana.org/domains/root/db/app",
+            "https://www.iana.org/domains/root/db/apple",
+            "https://www.iana.org/domains/root/db/aq",
+            "https://www.iana.org/domains/root/db/aquarelle",
+            "https://www.iana.org/domains/root/db/ar",
+            "https://www.iana.org/domains/root/db/arab",
+            "https://www.iana.org/domains/root/db/aramco",
+            "https://www.iana.org/domains/root/db/archi",
+            "https://www.iana.org/domains/root/db/army",
+            "https://www.iana.org/domains/root/db/arpa",
+            "https://www.iana.org/domains/root/db/art",
+            "https://www.iana.org/domains/root/db/arte",
+            "https://www.iana.org/domains/root/db/as",
+            "https://www.iana.org/domains/root/db/asda",
+            "https://www.iana.org/domains/root/db/asia",
+            "https://www.iana.org/domains/root/db/associates",
+            "https://www.iana.org/domains/root/db/at",
+            "https://www.iana.org/domains/root/db/athleta",
+            "https://www.iana.org/domains/root/db/attorney",
+            "https://www.iana.org/domains/root/db/au",
+            "https://www.iana.org/domains/root/db/auction",
+            "https://www.iana.org/domains/root/db/audi",
+            "https://www.iana.org/domains/root/db/audible",
+            "https://www.iana.org/domains/root/db/audio",
+            "https://www.iana.org/domains/root/db/auspost",
+            "https://www.iana.org/domains/root/db/author"
+          ],
+          "scripts": 4
+        },
+        {
+          "url": "https://www.iana.org/domains/int",
+          "status": 200,
+          "responseMs": 45,
+          "bytes": 6616,
+          "https": true,
+          "redirects": 0,
+          "title": "Intergovernmental Treaty (.INT) Domains",
+          "description": "",
+          "h1": 1,
+          "headings": [
+            {
+              "level": 1,
+              "text": ".INT Zone Management"
+            },
+            {
+              "level": 2,
+              "text": "Eligibility Criteria for a .int Domain"
+            },
+            {
+              "level": 2,
+              "text": "Register or Modify a .int Domain"
+            },
+            {
+              "level": 2,
+              "text": "Domain Names"
+            }
+          ],
+          "headingSkips": 0,
+          "images": 3,
+          "missingAlt": 0,
+          "emptyAlt": 2,
+          "lang": "",
+          "schema": false,
+          "internalLinks": [
+            "https://www.iana.org/",
+            "https://www.iana.org/domains",
+            "https://www.iana.org/protocols",
+            "https://www.iana.org/numbers",
+            "https://www.iana.org/about",
+            "https://www.iana.org/domains/int/policy",
+            "https://www.iana.org/domains/int/manage",
+            "https://www.iana.org/domains/root",
+            "https://www.iana.org/domains/root/db",
+            "https://www.iana.org/domains/root/files",
+            "https://www.iana.org/domains/root/manage",
+            "https://www.iana.org/domains/root/help",
+            "https://www.iana.org/domains/int",
+            "https://www.iana.org/domains/arpa",
+            "https://www.iana.org/domains/idn-tables",
+            "https://www.iana.org/help/idn-repository-procedure",
+            "https://www.iana.org/domains/lgrs",
+            "https://www.iana.org/domains/lgrs/root-zone",
+            "https://www.iana.org/domains/lgrs/reference",
+            "https://www.iana.org/dnssec",
+            "https://www.iana.org/dnssec/files",
+            "https://www.iana.org/dnssec/ceremonies",
+            "https://www.iana.org/dnssec/procedures",
+            "https://www.iana.org/dnssec/tcrs",
+            "https://www.iana.org/domains/reserved",
+            "https://www.iana.org/numbers/registries",
+            "https://www.iana.org/numbers/allocations/",
+            "https://www.iana.org/help/abuse",
+            "https://www.iana.org/time-zones",
+            "https://www.iana.org/news",
+            "https://www.iana.org/performance",
+            "https://www.iana.org/about/organization",
+            "https://www.iana.org/archive",
+            "https://www.iana.org/contact"
+          ],
+          "scripts": 3
+        }
+      ],
+      "robots": true,
+      "sitemap": false,
+      "broken": [],
+      "categories": {
+        "Performance": 97,
+        "SEO": 77,
+        "Accessibility": 85,
+        "Content": 100
+      },
+      "overall": 90,
+      "issues": [
+        {
+          "category": "SEO",
+          "title": "Missing meta description",
+          "url": "https://www.iana.org/",
+          "severity": "medium"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing structured data",
+          "url": "https://www.iana.org/",
+          "severity": "low"
+        },
+        {
+          "category": "Accessibility",
+          "title": "Missing document language",
+          "url": "https://www.iana.org/",
+          "severity": "medium"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing meta description",
+          "url": "https://www.iana.org/about",
+          "severity": "medium"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing structured data",
+          "url": "https://www.iana.org/about",
+          "severity": "low"
+        },
+        {
+          "category": "Accessibility",
+          "title": "Missing document language",
+          "url": "https://www.iana.org/about",
+          "severity": "medium"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing meta description",
+          "url": "https://www.iana.org/domains",
+          "severity": "medium"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing structured data",
+          "url": "https://www.iana.org/domains",
+          "severity": "low"
+        },
+        {
+          "category": "Accessibility",
+          "title": "Missing document language",
+          "url": "https://www.iana.org/domains",
+          "severity": "medium"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing meta description",
+          "url": "https://www.iana.org/domains/root",
+          "severity": "medium"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing structured data",
+          "url": "https://www.iana.org/domains/root",
+          "severity": "low"
+        },
+        {
+          "category": "Accessibility",
+          "title": "Missing document language",
+          "url": "https://www.iana.org/domains/root",
+          "severity": "medium"
+        },
+        {
+          "category": "Performance",
+          "title": "Large HTML payload",
+          "url": "https://www.iana.org/domains/root/db",
+          "severity": "medium"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing meta description",
+          "url": "https://www.iana.org/domains/root/db",
+          "severity": "medium"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing structured data",
+          "url": "https://www.iana.org/domains/root/db",
+          "severity": "low"
+        },
+        {
+          "category": "Accessibility",
+          "title": "Missing document language",
+          "url": "https://www.iana.org/domains/root/db",
+          "severity": "medium"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing meta description",
+          "url": "https://www.iana.org/domains/int",
+          "severity": "medium"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing structured data",
+          "url": "https://www.iana.org/domains/int",
+          "severity": "low"
+        },
+        {
+          "category": "Accessibility",
+          "title": "Missing document language",
+          "url": "https://www.iana.org/domains/int",
+          "severity": "medium"
+        },
+        {
+          "category": "SEO",
+          "title": "Sitemap unavailable",
+          "url": "https://www.iana.org/",
+          "severity": "low"
+        }
+      ]
+    },
+    "ai": {
+      "provider": "MiniLM · local",
+      "items": [
+        {
+          "category": "SEO",
+          "title": "Missing meta description",
+          "url": "https://www.iana.org/",
+          "severity": "medium",
+          "action": "Write a short meta description describing the page and the benefit of visiting it."
+        },
+        {
+          "category": "Accessibility",
+          "title": "Missing document language",
+          "url": "https://www.iana.org/",
+          "severity": "medium",
+          "action": "Set the lang attribute on the root html element to the page language."
+        },
+        {
+          "category": "Performance",
+          "title": "Large HTML payload",
+          "url": "https://www.iana.org/domains/root/db",
+          "severity": "medium",
+          "action": "Remove repeated inline assets and trim unused markup before serving the page."
+        },
+        {
+          "category": "SEO",
+          "title": "Missing structured data",
+          "url": "https://www.iana.org/",
+          "severity": "low",
+          "action": "Add valid JSON-LD for the primary entity and validate the markup."
+        },
+        {
+          "category": "SEO",
+          "title": "Sitemap unavailable",
+          "url": "https://www.iana.org/",
+          "severity": "low",
+          "action": "Publish a valid XML sitemap containing canonical, indexable page URLs."
+        }
+      ]
+    }
+  }
+]
