@@ -810,5 +810,616 @@
         }
       ]
     }
+  },
+  {
+    "site": "https://www.debian.org/",
+    "report": {
+      "checkedAt": "2026-12-28T18:48:22.646Z",
+      "pages": [
+        {
+          "url": "https://www.debian.org/",
+          "status": 200,
+          "responseMs": 747,
+          "bytes": 15863,
+          "https": true,
+          "redirects": 0,
+          "title": "Debian -- The Universal Operating System",
+          "description": "Debian is an operating system and a distribution of Free Software. It is maintained and updated through the work of many users who volunteer their time and effort.",
+          "h1": 4,
+          "headings": [
+            {
+              "level": 1,
+              "text": "Debian"
+            },
+            {
+              "level": 1,
+              "text": "The Community"
+            },
+            {
+              "level": 2,
+              "text": "Debian is a Community of People!"
+            },
+            {
+              "level": 3,
+              "text": "DC26 Group Photo"
+            },
+            {
+              "level": 3,
+              "text": "MiniDebConf Hamburg 2026"
+            },
+            {
+              "level": 3,
+              "text": "MiniDebConf Campinas 2026"
+            },
+            {
+              "level": 3,
+              "text": "Screenshot Calamares Installer"
+            },
+            {
+              "level": 3,
+              "text": "Debian is like a Swiss Army Knife"
+            },
+            {
+              "level": 3,
+              "text": "People have fun with Debian"
+            },
+            {
+              "level": 2,
+              "text": "People"
+            },
+            {
+              "level": 2,
+              "text": "Our Philosophy"
+            },
+            {
+              "level": 2,
+              "text": "Get Involved, Contribute"
+            },
+            {
+              "level": 2,
+              "text": "More..."
+            },
+            {
+              "level": 1,
+              "text": "The Operating System"
+            },
+            {
+              "level": 2,
+              "text": "Debian is a complete Free Operating System!"
+            },
+            {
+              "level": 2,
+              "text": "Why Debian"
+            },
+            {
+              "level": 2,
+              "text": "User Support"
+            },
+            {
+              "level": 2,
+              "text": "Security Updates"
+            },
+            {
+              "level": 2,
+              "text": "More..."
+            },
+            {
+              "level": 1,
+              "text": "Project News"
+            },
+            {
+              "level": 2,
+              "text": "News and Announcements about Debian"
+            }
+          ],
+          "headingSkips": 0,
+          "images": 16,
+          "missingAlt": 0,
+          "emptyAlt": 8,
+          "lang": "en",
+          "schema": false,
+          "internalLinks": [
+            "https://www.debian.org/",
+            "https://www.debian.org/intro/people",
+            "https://www.debian.org/intro/philosophy",
+            "https://www.debian.org/devel/join/",
+            "https://www.debian.org/intro/index",
+            "https://www.debian.org/distrib",
+            "https://www.debian.org/intro/why_debian",
+            "https://www.debian.org/support",
+            "https://www.debian.org/security/",
+            "https://www.debian.org/News/2026/20261121",
+            "https://www.debian.org/News/2026/20260831",
+            "https://www.debian.org/News/2026/20260807",
+            "https://www.debian.org/News/2026/20260712",
+            "https://www.debian.org/News/2026/2026071102",
+            "https://www.debian.org/News",
+            "https://www.debian.org/News/news",
+            "https://www.debian.org/intro/cn",
+            "https://www.debian.org/contact",
+            "https://www.debian.org/license",
+            "https://www.debian.org/trademark"
+          ],
+          "scripts": 0
+        },
+        {
+          "url": "https://www.debian.org/intro/people",
+          "status": 200,
+          "responseMs": 713,
+          "bytes": 9233,
+          "https": true,
+          "redirects": 0,
+          "title": "Debian -- People: Who we are and what we do",
+          "description": "",
+          "h1": 1,
+          "headings": [
+            {
+              "level": 1,
+              "text": "People: Who we are and what we do"
+            },
+            {
+              "level": 2,
+              "text": "How it all started"
+            },
+            {
+              "level": 2,
+              "text": "Developers and Contributors"
+            },
+            {
+              "level": 2,
+              "text": "Individuals and Organizations supporting Debian"
+            },
+            {
+              "level": 2,
+              "text": "Debian Users"
+            }
+          ],
+          "headingSkips": 0,
+          "images": 1,
+          "missingAlt": 0,
+          "emptyAlt": 0,
+          "lang": "en",
+          "schema": false,
+          "internalLinks": [
+            "https://www.debian.org/",
+            "https://www.debian.org/intro/people",
+            "https://www.debian.org/doc/manuals/project-history/",
+            "https://www.debian.org/devel/developers.loc",
+            "https://www.debian.org/intro/organization",
+            "https://www.debian.org/devel/",
+            "https://www.debian.org/intro/philosophy",
+            "https://www.debian.org/mirror/sponsors",
+            "https://www.debian.org/partners/",
+            "https://www.debian.org/consultants",
+            "https://www.debian.org/CD/vendors",
+            "https://www.debian.org/distrib/pre-installed",
+            "https://www.debian.org/events/merchandise",
+            "https://www.debian.org/users/",
+            "https://www.debian.org/intro/cn",
+            "https://www.debian.org/contact",
+            "https://www.debian.org/license",
+            "https://www.debian.org/trademark"
+          ],
+          "scripts": 0
+        },
+        {
+          "url": "https://www.debian.org/intro/philosophy",
+          "status": 200,
+          "responseMs": 728,
+          "bytes": 10227,
+          "https": true,
+          "redirects": 0,
+          "title": "Debian -- Our Philosophy: Why we do it and how we do it",
+          "description": "",
+          "h1": 1,
+          "headings": [
+            {
+              "level": 1,
+              "text": "Our Philosophy: Why we do it and how we do it"
+            },
+            {
+              "level": 2,
+              "text": "Our Mission: Creating a Free Operating System"
+            },
+            {
+              "level": 2,
+              "text": "Our Values: How the Community works"
+            }
+          ],
+          "headingSkips": 0,
+          "images": 1,
+          "missingAlt": 0,
+          "emptyAlt": 0,
+          "lang": "en",
+          "schema": false,
+          "internalLinks": [
+            "https://www.debian.org/",
+            "https://www.debian.org/intro/philosophy",
+            "https://www.debian.org/intro/free",
+            "https://www.debian.org/social_contract",
+            "https://www.debian.org/intro/people",
+            "https://www.debian.org/devel/developers.loc",
+            "https://www.debian.org/intro/organization",
+            "https://www.debian.org/devel/constitution",
+            "https://www.debian.org/intro/diversity",
+            "https://www.debian.org/code_of_conduct",
+            "https://www.debian.org/doc/developers-reference/",
+            "https://www.debian.org/doc/debian-policy/",
+            "https://www.debian.org/devel/",
+            "https://www.debian.org/intro/cn",
+            "https://www.debian.org/contact",
+            "https://www.debian.org/license",
+            "https://www.debian.org/trademark"
+          ],
+          "scripts": 0
+        },
+        {
+          "url": "https://www.debian.org/devel/join/",
+          "status": 200,
+          "responseMs": 774,
+          "bytes": 11918,
+          "https": true,
+          "redirects": 0,
+          "title": "Debian -- How to join Debian",
+          "description": "",
+          "h1": 1,
+          "headings": [
+            {
+              "level": 1,
+              "text": "How to join Debian"
+            },
+            {
+              "level": 2,
+              "text": "Reading"
+            },
+            {
+              "level": 2,
+              "text": "Contributing"
+            },
+            {
+              "level": 2,
+              "text": "Joining"
+            }
+          ],
+          "headingSkips": 0,
+          "images": 1,
+          "missingAlt": 0,
+          "emptyAlt": 0,
+          "lang": "en",
+          "schema": false,
+          "internalLinks": [
+            "https://www.debian.org/",
+            "https://www.debian.org/devel/join/",
+            "https://www.debian.org/intro/diversity",
+            "https://www.debian.org/social_contract",
+            "https://www.debian.org/MailingLists/",
+            "https://www.debian.org/News/weekly/",
+            "https://www.debian.org/MailingLists/subscribe",
+            "https://www.debian.org/devel/join/newmaint",
+            "https://www.debian.org/devel/wnpp/",
+            "https://www.debian.org/doc/",
+            "https://www.debian.org/devel/website/",
+            "https://www.debian.org/international/",
+            "https://www.debian.org/doc/debian-policy/",
+            "https://www.debian.org/doc/developers-reference/",
+            "https://www.debian.org/intro/cn",
+            "https://www.debian.org/contact",
+            "https://www.debian.org/license",
+            "https://www.debian.org/trademark"
+          ],
+          "scripts": 0
+        },
+        {
+          "url": "https://www.debian.org/intro/index",
+          "status": 200,
+          "responseMs": 771,
+          "bytes": 11761,
+          "https": true,
+          "redirects": 0,
+          "title": "Debian -- Introduction to Debian",
+          "description": "",
+          "h1": 1,
+          "headings": [
+            {
+              "level": 1,
+              "text": "Introduction to Debian"
+            },
+            {
+              "level": 2,
+              "text": "Debian is a Community"
+            },
+            {
+              "level": 2,
+              "text": "Debian is an Operating System"
+            }
+          ],
+          "headingSkips": 0,
+          "images": 1,
+          "missingAlt": 0,
+          "emptyAlt": 0,
+          "lang": "en",
+          "schema": false,
+          "internalLinks": [
+            "https://www.debian.org/",
+            "https://www.debian.org/intro/index",
+            "https://www.debian.org/intro/people",
+            "https://www.debian.org/intro/philosophy",
+            "https://www.debian.org/devel/join/",
+            "https://www.debian.org/intro/help",
+            "https://www.debian.org/social_contract",
+            "https://www.debian.org/intro/diversity",
+            "https://www.debian.org/code_of_conduct",
+            "https://www.debian.org/partners/",
+            "https://www.debian.org/donations",
+            "https://www.debian.org/legal/",
+            "https://www.debian.org/contact",
+            "https://www.debian.org/distrib",
+            "https://www.debian.org/intro/why_debian",
+            "https://www.debian.org/support",
+            "https://www.debian.org/security",
+            "https://www.debian.org/distrib/packages",
+            "https://www.debian.org/doc",
+            "https://www.debian.org/bugs",
+            "https://www.debian.org/blends",
+            "https://www.debian.org/devel",
+            "https://www.debian.org/ports",
+            "https://www.debian.org/intro/search",
+            "https://www.debian.org/intro/cn",
+            "https://www.debian.org/intro/about",
+            "https://www.debian.org/intro/free",
+            "https://www.debian.org/legal",
+            "https://www.debian.org/distrib/",
+            "https://www.debian.org/distrib/netinst",
+            "https://www.debian.org/CD/",
+            "https://www.debian.org/blends/",
+            "https://www.debian.org/devel/",
+            "https://www.debian.org/News/",
+            "https://www.debian.org/News/weekly/",
+            "https://www.debian.org/events/",
+            "https://www.debian.org/doc/",
+            "https://www.debian.org/releases/",
+            "https://www.debian.org/international/",
+            "https://www.debian.org/security/",
+            "https://www.debian.org/Bugs/",
+            "https://www.debian.org/MailingLists/",
+            "https://www.debian.org/sitemap",
+            "https://www.debian.org/license",
+            "https://www.debian.org/trademark"
+          ],
+          "scripts": 0
+        },
+        {
+          "url": "https://www.debian.org/distrib/",
+          "status": 200,
+          "responseMs": 1528,
+          "bytes": 15122,
+          "https": true,
+          "redirects": 1,
+          "title": "Download Debian",
+          "description": "",
+          "h1": 1,
+          "headings": [
+            {
+              "level": 1,
+              "text": "Download Debian"
+            },
+            {
+              "level": 2,
+              "text": "Download an installation image"
+            },
+            {
+              "level": 2,
+              "text": "Try Debian live before installing"
+            },
+            {
+              "level": 2,
+              "text": "Buy CDs, DVDs or USB sticks from a\n      vendor of Debian installation media"
+            },
+            {
+              "level": 2,
+              "text": "Buy a computer with Debian\n      pre-installed"
+            },
+            {
+              "level": 2,
+              "text": "Use a Debian cloud image"
+            }
+          ],
+          "headingSkips": 0,
+          "images": 1,
+          "missingAlt": 0,
+          "emptyAlt": 0,
+          "lang": "en",
+          "schema": false,
+          "internalLinks": [
+            "https://www.debian.org/",
+            "https://www.debian.org/distrib/",
+            "https://www.debian.org/CD/http-ftp/",
+            "https://www.debian.org/releases/stable/installmanual",
+            "https://www.debian.org/releases/stable/releasenotes",
+            "https://www.debian.org/devel/debian-installer/",
+            "https://www.debian.org/CD/verify",
+            "https://www.debian.org/distrib/netinst",
+            "https://www.debian.org/CD/",
+            "https://www.debian.org/CD/live",
+            "https://www.debian.org/CD/vendors/",
+            "https://www.debian.org/distrib/pre-installed",
+            "https://www.debian.org/intro/cn",
+            "https://www.debian.org/intro/about",
+            "https://www.debian.org/social_contract",
+            "https://www.debian.org/code_of_conduct",
+            "https://www.debian.org/intro/free",
+            "https://www.debian.org/legal",
+            "https://www.debian.org/intro/help",
+            "https://www.debian.org/blends/",
+            "https://www.debian.org/distrib/packages",
+            "https://www.debian.org/devel/",
+            "https://www.debian.org/News/",
+            "https://www.debian.org/News/weekly/",
+            "https://www.debian.org/events/",
+            "https://www.debian.org/doc/",
+            "https://www.debian.org/releases/",
+            "https://www.debian.org/support",
+            "https://www.debian.org/international/",
+            "https://www.debian.org/security/",
+            "https://www.debian.org/Bugs/",
+            "https://www.debian.org/MailingLists/",
+            "https://www.debian.org/sitemap",
+            "https://www.debian.org/contact",
+            "https://www.debian.org/license",
+            "https://www.debian.org/trademark"
+          ],
+          "scripts": 0
+        }
+      ],
+      "robots": false,
+      "sitemap": false,
+      "broken": [],
+      "categories": {
+        "Performance": 97,
+        "SEO": 78,
+        "Accessibility": 100,
+        "Content": 97
+      },
+      "overall": 93,
+      "issues": [
+        {
+          "category": "SEO",
+          "title": "Missing structured data",
+          "url": "https://www.debian.org/",
+          "severity": "low"
+        },
+        {
+          "category": "Content",
+          "title": "Provide one descriptive main heading",
+          "url": "https://www.debian.org/",
+          "severity": "medium"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing meta description",
+          "url": "https://www.debian.org/intro/people",
+          "severity": "medium"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing structured data",
+          "url": "https://www.debian.org/intro/people",
+          "severity": "low"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing meta description",
+          "url": "https://www.debian.org/intro/philosophy",
+          "severity": "medium"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing structured data",
+          "url": "https://www.debian.org/intro/philosophy",
+          "severity": "low"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing meta description",
+          "url": "https://www.debian.org/devel/join/",
+          "severity": "medium"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing structured data",
+          "url": "https://www.debian.org/devel/join/",
+          "severity": "low"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing meta description",
+          "url": "https://www.debian.org/intro/index",
+          "severity": "medium"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing structured data",
+          "url": "https://www.debian.org/intro/index",
+          "severity": "low"
+        },
+        {
+          "category": "Performance",
+          "title": "Slow HTTP response",
+          "url": "https://www.debian.org/distrib/",
+          "severity": "medium"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing meta description",
+          "url": "https://www.debian.org/distrib/",
+          "severity": "medium"
+        },
+        {
+          "category": "SEO",
+          "title": "Missing structured data",
+          "url": "https://www.debian.org/distrib/",
+          "severity": "low"
+        },
+        {
+          "category": "SEO",
+          "title": "Robots file unavailable",
+          "url": "https://www.debian.org/",
+          "severity": "low"
+        },
+        {
+          "category": "SEO",
+          "title": "Sitemap unavailable",
+          "url": "https://www.debian.org/",
+          "severity": "low"
+        }
+      ]
+    },
+    "ai": {
+      "provider": "MiniLM · local",
+      "items": [
+        {
+          "category": "Content",
+          "title": "Provide one descriptive main heading",
+          "url": "https://www.debian.org/",
+          "severity": "medium",
+          "action": "Use one descriptive H1 for the main topic. Nest subsections under H2 and H3."
+        },
+        {
+          "category": "SEO",
+          "title": "Missing meta description",
+          "url": "https://www.debian.org/intro/people",
+          "severity": "medium",
+          "action": "Write a short meta description describing the page and the benefit of visiting it."
+        },
+        {
+          "category": "Performance",
+          "title": "Slow HTTP response",
+          "url": "https://www.debian.org/distrib/",
+          "severity": "medium",
+          "action": "Measure server processing time and cache repeat responses where appropriate."
+        },
+        {
+          "category": "SEO",
+          "title": "Missing structured data",
+          "url": "https://www.debian.org/",
+          "severity": "low",
+          "action": "Add valid JSON-LD for the primary entity and validate the markup."
+        },
+        {
+          "category": "SEO",
+          "title": "Robots file unavailable",
+          "url": "https://www.debian.org/",
+          "severity": "low",
+          "action": "Publish a plain-text robots.txt at the origin and include the sitemap location."
+        },
+        {
+          "category": "SEO",
+          "title": "Sitemap unavailable",
+          "url": "https://www.debian.org/",
+          "severity": "low",
+          "action": "Publish a valid XML sitemap containing canonical, indexable page URLs."
+        }
+      ]
+    }
   }
 ]

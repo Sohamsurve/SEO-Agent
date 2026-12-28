@@ -1,6 +1,12 @@
-# Assessment milestones
-1. Establish reproducible install, database and launch commands.
-2. Verify account lifecycle, billing events and server-enforced limits.
-3. Verify crawler, persistent schedules, retry recovery and structured recommendations.
-4. Exercise React screens against the API and test two public sites.
-5. Record verification evidence, deployment requirements and submission materials.
+# Delivery status
+
+- [x] Create the project, durable schema, local configuration and Git history.
+- [x] Implement accounts, session rotation, password reset, admin roles and account disable.
+- [x] Implement subscriptions, verifier-backed mock checkout, optional Stripe adapter and downgrade reconciliation.
+- [x] Implement live URL checks, robots-aware crawler, scoring, scheduled runs, locking, retry and AI.
+- [x] Build responsive React screens and exercise the local browser workflow.
+- [x] Save live audit evidence, a dashboard screenshot and a narrated walkthrough.
+- [x] Run lint, isolated tests and a production build. Configure GitHub Actions.
+- [x] Prepare publication instructions, Docker build and an email draft.
+- [ ] Owner creates the public repository, pushes main and checks hosted CI.
+- [ ] Owner deploys to an HTTPS host with durable storage, verifies the hosted account and adds links to the submission.
