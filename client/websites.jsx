@@ -296,7 +296,9 @@ function Report({ site, id }) {
   );
 }
 function Detail({ id, user, runId }) {
-  const q = useLoad("/sites/" + id, true),
+  const [pages, setPages] = useState([]);
+  const before = pages.at(-1);
+  const q = useLoad("/sites/" + id + (before ? "?before=" + before : ""), true),
     [edit, setEdit] = useState(false),
     [busy, setBusy] = useState(false),
     [err, setErr] = useState("");
@@ -381,6 +383,20 @@ function Detail({ id, user, runId }) {
             <ChevronRight size={15} />
           </a>
         ))}
+        {(before || q.data.nextBefore) && (
+          <div className="actions">
+            {before && (
+              <button onClick={() => setPages(pages.slice(0, -1))}>
+                Newer runs
+              </button>
+            )}
+            {q.data.nextBefore && (
+              <button onClick={() => setPages([...pages, q.data.nextBefore])}>
+                Older runs
+              </button>
+            )}
+          </div>
+        )}
         {!runs.length && (
           <p>Your first run will appear when the worker picks it up.</p>
         )}

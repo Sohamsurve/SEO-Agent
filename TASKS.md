@@ -8,5 +8,5 @@
 - [x] Save live audit evidence, a dashboard screenshot and a narrated walkthrough.
 - [x] Run lint, isolated tests and a production build. Configure GitHub Actions.
 - [x] Prepare publication instructions, Docker build and an email draft.
-- [ ] Owner creates the public repository, pushes main and checks hosted CI.
+- [x] Publish the repository under Sohamsurve and verify GitHub Actions on main.
 - [ ] Owner deploys to an HTTPS host with durable storage, verifies the hosted account and adds links to the submission.

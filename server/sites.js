@@ -137,12 +137,24 @@ sites.delete("/:id", (req, res) => {
 });
 sites.get("/:id", (req, res) => {
   const site = siteFor(req.params.id, req.user.id);
+  const cursor = req.query.before;
+  if (
+    cursor !== undefined &&
+    (typeof cursor !== "string" ||
+      !/^[1-9]\d*$/.test(cursor) ||
+      !Number.isSafeInteger(Number(cursor)))
+  )
+    fail(400, "Invalid history cursor.");
+  const rows = all(
+    "SELECT id,status,tries,slot,started,finished,error,ai_status,json_extract(report,'$.overall') score FROM runs WHERE site=? AND id<? ORDER BY id DESC LIMIT 201",
+    site.id,
+    cursor === undefined ? Number.MAX_SAFE_INTEGER : Number(cursor),
+  );
+  const runs = rows.slice(0, 200);
   res.json({
     site,
-    runs: all(
-      "SELECT id,status,tries,slot,started,finished,error,ai_status,json_extract(report,'$.overall') score FROM runs WHERE site=? ORDER BY id DESC LIMIT 200",
-      site.id,
-    ),
+    runs,
+    nextBefore: rows.length > 200 ? runs.at(-1).id : null,
   });
 });
 sites.get("/:id/runs/:run", (req, res) => {

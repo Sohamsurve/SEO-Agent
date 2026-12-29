@@ -22,3 +22,5 @@ All routes begin with `/api`. Use JSON for request bodies and include `X-FlowPil
 | POST | /stripe/webhook | Verify provider event and reconcile entitlements |
 
 Creation returns 201, successful deletion/reset/logout returns 204, and ordinary reads return 200. Invalid input gives 400, an expired session gives 401, refused authorization gives 403, missing owned resources give 404, and entitlement conflicts give 409.
+
+Site detail returns up to 200 runs in descending order. When nextBefore is present, pass its value as the before query parameter to read older runs.

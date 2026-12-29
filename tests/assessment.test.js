@@ -517,3 +517,28 @@ test("Pause and resume preserve the minimum time between scheduled runs", () => 
     one("SELECT due FROM sites WHERE id=?", s).due >= latest.slot + 86400000,
   );
 });
+
+test("Run history includes older runs without duplicating the page boundary", async () => {
+  const request = client(),
+    user = await signup(request),
+    id = site(user.data.id);
+  tx(() => {
+    for (let i = 0; i < 205; i++)
+      run(
+        "INSERT INTO runs(site,revision,slot,status,ready) VALUES(?,1,?,'queued',0)",
+        id,
+        i,
+      );
+  });
+  const first = (await request("/sites/" + id)).data;
+  assert.equal(first.runs.length, 200);
+  const second = (await request("/sites/" + id + "?before=" + first.nextBefore))
+    .data;
+  assert.equal(second.runs.length, 5);
+  assert.equal(second.nextBefore, null);
+  assert.equal(
+    new Set([...first.runs, ...second.runs].map((r) => r.id)).size,
+    205,
+  );
+  assert.equal((await request("/sites/" + id + "?before=invalid")).code, 400);
+});
