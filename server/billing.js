@@ -1,3 +1,4 @@
+import { createRazorpay, razorpayConfig } from "./razorpay.js";
 import Stripe from "stripe";
 import { Router } from "express";
 import { createHmac, timingSafeEqual } from "node:crypto";
@@ -13,8 +14,10 @@ import {
   plans,
 } from "./db.js";
 export const provider = process.env.BILLING_PROVIDER || "mock";
-if (!["stripe", "mock"].includes(provider))
+if (!["stripe", "razorpay", "mock"].includes(provider))
   throw Error("Unknown BILLING_PROVIDER");
+export const razorpay =
+  provider === "razorpay" ? createRazorpay(razorpayConfig(process.env)) : null;
 const prices = {
   Pro: process.env.STRIPE_PRO_PRICE_ID,
   Business: process.env.STRIPE_BUSINESS_PRICE_ID,
@@ -123,6 +126,9 @@ export const billing = Router();
 billing.get("/", (req, res) =>
   res.json({
     provider,
+    plan: req.user.plan,
+    state: req.user.billing,
+    hasSubscription: razorpay?.hasSubscription(req.user.id),
     history: all(
       "SELECT plan,state,created FROM events WHERE user=? ORDER BY rowid DESC LIMIT 40",
       req.user.id,
@@ -132,6 +138,7 @@ billing.get("/", (req, res) =>
 billing.post("/checkout", async (req, res) => {
   const { plan } = req.body;
   if (!Object.hasOwn(plans, plan)) fail(400, "Unknown plan.");
+  if (razorpay) return res.json(await razorpay.checkout(req.user.id, plan));
   if (!stripe) {
     const id = token();
     run(
@@ -193,7 +200,7 @@ billing.get("/checkout/:id", (req, res) => {
     req.params.id,
     req.user.id,
   );
-  if (!o || stripe) fail(404, "Checkout not found.");
+  if (!o || provider !== "mock") fail(404, "Checkout not found.");
   res.json(o);
 });
 billing.post("/checkout/:id", (req, res) => {
@@ -202,7 +209,7 @@ billing.post("/checkout/:id", (req, res) => {
     req.params.id,
     req.user.id,
   );
-  if (!o || stripe) fail(404, "Checkout not found.");
+  if (!o || provider !== "mock") fail(404, "Checkout not found.");
   if (!["paid", "failed"].includes(req.body.outcome))
     fail(400, "Choose a checkout outcome.");
   if (Date.now() - o.created > 1800000) fail(410, "Checkout expired.");

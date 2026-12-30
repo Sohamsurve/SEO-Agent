@@ -21,6 +21,7 @@ CREATE INDEX IF NOT EXISTS due_sites ON sites(active,due);
 CREATE TABLE IF NOT EXISTS runs(id INTEGER PRIMARY KEY,site INTEGER REFERENCES sites(id) ON DELETE CASCADE,revision INTEGER,slot INTEGER,status TEXT,tries INTEGER DEFAULT 0,ready INTEGER,lease TEXT,started INTEGER,finished INTEGER,error TEXT,report TEXT,ai TEXT,ai_status TEXT DEFAULT 'ineligible',ai_tries INTEGER DEFAULT 0,ai_ready INTEGER DEFAULT 0,ai_lease TEXT,UNIQUE(site,revision,slot));
 CREATE INDEX IF NOT EXISTS ready_runs ON runs(status,ready);
 CREATE TABLE IF NOT EXISTS events(id TEXT PRIMARY KEY,user INTEGER REFERENCES users(id),plan TEXT,state TEXT,created INTEGER);
+CREATE TABLE IF NOT EXISTS razorpay_subscriptions(user INTEGER PRIMARY KEY REFERENCES users(id),reference TEXT UNIQUE NOT NULL,subscription TEXT UNIQUE,created INTEGER NOT NULL,revision INTEGER NOT NULL DEFAULT 0);
 CREATE TABLE IF NOT EXISTS orders(id TEXT PRIMARY KEY,user INTEGER REFERENCES users(id),plan TEXT,created INTEGER,done INTEGER DEFAULT 0);`);
 export const one = (q, ...args) => db.prepare(q).get(...args);
 export const all = (q, ...args) => db.prepare(q).all(...args);

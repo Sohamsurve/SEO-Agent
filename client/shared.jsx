@@ -104,15 +104,19 @@ function Scores({ categories }) {
     </div>
   );
 }
-function Pricing({ buy, user, busy }) {
+function Pricing({ buy, user, busy, hostedPrices }) {
   return (
     <div className="plans">
       {["Free", "Pro", "Business"].map((p, i) => (
         <article key={p}>
           <h3>{p}</h3>
           <h2>
-            ${[0, 9, 29][i]}
-            <em> / month</em>
+            {hostedPrices
+              ? i
+                ? "Monthly INR plan"
+                : "₹0"
+              : "$" + [0, 9, 29][i]}
+            <em>{hostedPrices && i ? " · price on Razorpay" : " / month"}</em>
           </h2>
           <p>
             {

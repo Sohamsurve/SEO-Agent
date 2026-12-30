@@ -20,7 +20,20 @@ function Billing({ user, sub, refresh }) {
       return () => clearInterval(t);
     }
   }, [sub, refresh]);
+  useEffect(() => {
+    if (q.data && (q.data.plan !== user.plan || q.data.state !== user.billing))
+      refresh();
+  }, [q.data, user.plan, user.billing, refresh]);
   async function buy(plan) {
+    if (
+      q.data?.provider === "razorpay" &&
+      plan === "Free" &&
+      !confirm(
+        "Cancel this Razorpay subscription immediately and use Free limits?",
+      )
+    )
+      return;
+    setErr("");
     setBusy(true);
     try {
       const r = await api("/billing/checkout", "POST", { plan });
@@ -40,7 +53,9 @@ function Billing({ user, sub, refresh }) {
       <Badge>
         {q.data.provider === "mock"
           ? "Mock checkout · no payment required"
-          : "Stripe test mode"}
+          : q.data.provider === "razorpay"
+            ? "Razorpay test mode"
+            : "Stripe test mode"}
       </Badge>
       {sub && (
         <p>
@@ -50,7 +65,25 @@ function Billing({ user, sub, refresh }) {
         </p>
       )}
       <ErrorBox error={err} />
-      <Pricing user={user} buy={buy} busy={busy} />
+      {q.data.provider === "razorpay" && (
+        <p>
+          Authorize payment on Razorpay, then return here to see your updated
+          plan. Test subscriptions run for up to 12 monthly charges.
+        </p>
+      )}
+      <Pricing
+        user={user}
+        buy={buy}
+        busy={busy}
+        hostedPrices={q.data.provider === "razorpay"}
+      />
+      {q.data.provider === "razorpay" &&
+        q.data.hasSubscription &&
+        user.plan === "Free" && (
+          <button disabled={busy} onClick={() => buy("Free")}>
+            Cancel pending subscription
+          </button>
+        )}
       <section className="box">
         <h2>Billing history</h2>
         {q.data.history.length ? (

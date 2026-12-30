@@ -58,10 +58,10 @@ The browser test uses installed Google Chrome on macOS. On another system, set `
 
 React, Vite, Express, Node.js, SQLite in WAL mode, parse5, ONNX Runtime, a quantized MiniLM encoder, Playwright and the Node test runner. The assessment allows documented stack changes. SQLite makes the whole assignment reproducible with one local database file. The deployment requires durable storage and a long-running worker. See [DECISIONS.md](DECISIONS.md).
 
-Copy `.env.example` to `.env` for overrides. Set `APP_ORIGIN` to the exact browser origin, and set `PORT` to its local listening port. `DATA_DIR` holds accounts, sessions, jobs, audit evidence and model files. Keep it private. Set `BILLING_PROVIDER=stripe` only after configuring test credentials and price IDs. Set `AI_PROVIDER=openrouter`, `OPENROUTER_API_KEY` and a free `AI_MODEL` to use the optional remote generation provider.
+Copy `.env.example` to `.env` for overrides. Set `APP_ORIGIN` to the exact browser origin, and set `PORT` to its local listening port. `DATA_DIR` holds accounts, sessions, jobs, audit evidence and model files. Keep it private. For India, set `BILLING_PROVIDER=razorpay` after configuring the five Razorpay test settings and public webhook. Stripe test billing is also available. Set `AI_PROVIDER=openrouter`, `OPENROUTER_API_KEY` and a free `AI_MODEL` to use the optional remote generation provider.
 
 ## Verification and handoff
 
 The saved live evidence contains Example Domain (1 page), IANA (6 pages) and Debian (6 pages). Each report includes the UTC timestamp, URLs, measurements, scores, findings and local-model recommendations. The recorded session demonstrates a separate real IANA run. Results can change as remote sites change. [Live audit evidence](docs/live-audits.json)
 
-[Security and limitations](SECURITY.md) · [Architecture](docs/ARCHITECTURE.md) · [API](docs/API.md) · [Deployment and Stripe setup](docs/DEPLOYMENT.md) · [Submission draft](docs/SUBMISSION.md)
+[Security and limitations](SECURITY.md) · [Architecture](docs/ARCHITECTURE.md) · [API](docs/API.md) · [Deployment and payment gateway setup](docs/DEPLOYMENT.md) · [Submission draft](docs/SUBMISSION.md)

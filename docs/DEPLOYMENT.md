@@ -67,3 +67,14 @@ Create the hosted reviewer account with `docker exec flowpilot npm run demo`. Re
 | Site state disappears after restart | Confirm the same volume is mounted on /app/data. |
 
 Back up the database with SQLite's backup mechanism or stop the processes before copying the whole data directory, including WAL state and the signing key. A database reset is unnecessary during normal deployment.
+
+## Razorpay Test Mode (India)
+
+1. In the Razorpay **Test Mode** dashboard generate a test key pair. Create two distinct monthly INR subscription plans for Pro and Business. Free is managed inside FlowPilot.
+2. Copy the five `RAZORPAY_*` entries from `.env.example` into your private `.env`. Fill the key pair, both plan IDs and a separately chosen webhook signing secret. Set `BILLING_PROVIDER=razorpay` and restart the API. The server checks the test-key prefix at startup.
+3. Register **https://YOUR-PUBLIC-HOST/api/razorpay/webhook** in the test dashboard with the same webhook secret. Subscribe to all available subscription lifecycle events, including activated, charged, updated, pending, halted, paused, resumed, completed and cancelled. Use a reachable HTTPS deployment for webhook testing.
+4. Sign in with a fresh Free account. Choose Pro and authorize using the subscription link and a Razorpay **test card** from the guide below. Return to Plans & billing. Verify the webhook received a 200 and the app shows Pro. A provider-created checkout by itself keeps Free entitlements.
+5. Choose Business on the active subscription to request an immediate plan change. Select Free to cancel immediately. The test dashboard can simulate a failed renewal and recovery. Pending, halted, paused and terminal subscriptions receive Free limits. Replayed and delayed callbacks reconcile against the current provider subscription.
+6. For a hosted reviewer, share the test instructions and hosted login privately. Keep merchant keys and the webhook secret on the server. Each new test subscription is configured for up to 12 monthly charges at the amount set in its Razorpay dashboard plan.
+
+[Razorpay subscription test cards and scenarios](https://razorpay.com/docs/payments/subscriptions/test/) · [Subscription API](https://razorpay.com/docs/api/payments/subscriptions/create-subscription/)

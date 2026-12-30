@@ -4,7 +4,7 @@ import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { one, dir } from "./db.js";
 import auth, { protect } from "./auth.js";
-import { billing, webhook } from "./billing.js";
+import { billing, webhook, razorpay } from "./billing.js";
 import { sites } from "./sites.js";
 export const app = express(),
   origin = process.env.APP_ORIGIN || "http://localhost:3000";
@@ -29,6 +29,12 @@ app.post(
   express.raw({ type: "application/json" }),
   webhook,
 );
+if (razorpay)
+  app.post(
+    "/api/razorpay/webhook",
+    express.raw({ type: "application/json" }),
+    razorpay.webhook,
+  );
 app.use("/api", (req, res, next) => {
   res.set("Cache-Control", "no-store");
   if (
@@ -55,12 +61,9 @@ app.get("/", (_req, res) => res.sendFile(path.join(dist, "index.html")));
 app.use((err, _req, res, _next) => {
   const code = err.status || 500;
   if (code >= 500) console.error("Request failed:", err.name, err.code || "");
-  res
-    .status(code)
-    .json({
-      error:
-        code >= 500 ? "Service unavailable. Please try again." : err.message,
-    });
+  res.status(code).json({
+    error: code >= 500 ? "Service unavailable. Please try again." : err.message,
+  });
 });
 if (import.meta.url === pathToFileURL(process.argv[1]).href)
   app.listen(
